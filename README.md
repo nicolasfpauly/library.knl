@@ -25,7 +25,7 @@ A capture is refused if a boundary would create a clip shorter than the firmware
 
 ## From a sound to an edit
 
-Press green to enter a folder. Press the scissors to open the selected file in [Clip Editor](https://github.com/nicolasfpauly/clipeditor). Press the scissors again to return to your selection.
+Press green to enter a folder. Press the scissors to open the selected file in [Clip Editor](https://github.com/nicolasfpauly/clipeditor.knl). Press the scissors again to return to your selection.
 
 Press the blue encoder to cycle between names, durations and file sizes.
 
