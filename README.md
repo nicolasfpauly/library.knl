@@ -2,7 +2,7 @@
 
 OP-1 original · Hundekraft 3.4 beta 25 · standard · 0.3.0 · experimental
 
-Browse clips, recordings and samples without leaving Tape. Press **Shift + Tape** with the transport stopped. Turn blue to choose a source, then turn green to browse and audition the files.
+Stop Tape and press **Shift + Tape**. Blue selects the source. Green browses and previews.
 
 <br>
 
@@ -47,9 +47,12 @@ The screenshots above show the earlier 0.2.0 layout with example files with OG U
 
 [library.knl](dist/library.knl)
 
-Install only library.knl with Qennel and restart. Keep a backup. Disable legacy TapeEdit if it owns Shift + Tape. Keep your normal FX Presets setup. Library needs neither FX Presets nor NFP. Scissors requires a compatible Clip Editor using clipeditor.ui v1. Existing private clips, settings and recordings use the same paths. This version does not add USB DISK folders.
+Install only library.knl with Qennel and restart. Keep a backup. Disable legacy TapeEdit if it owns Shift + Tape. FX Presets is optional. Scissors requires a compatible Clip Editor using clipeditor.ui v1. Existing private clips, settings and recordings use the same paths. This version does not add USB DISK folders.
 
 The standalone build passed host simulations with mocked device services and a beta 25 import and relocation check. Hardware verification is outstanding.
+
+<details>
+<summary>Build instructions</summary>
 
 ## Build
 
@@ -64,6 +67,8 @@ shasum -a 256 -c SHA256SUMS
 sh tests/run.sh
 ```
 
+</details>
+
 ## Credits
 
-Nicolas Franck Pauly · NFP. Based on Hundekraft and pcppcp’s op1r work. Independent project for the Teenage Engineering OP-1. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Nicolas Franck Pauly. Based on Hundekraft and pcppcp’s op1r work. Independent project for the Teenage Engineering OP-1. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
