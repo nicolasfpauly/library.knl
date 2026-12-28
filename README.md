@@ -1,18 +1,20 @@
 # Library
 
-Browse clips, loops and recordings.
+Browse, record and reuse audio on Tape.
 
 0.5.6 · HK 3.4 beta 27 · experimental · OP-1 original
 
-[Download library.knl](https://github.com/nicolasfpauly/hundekraft-mods/raw/f8b23564c784e08769c8dadc712d1ea5e0621144/dist/library.knl) · [Guide](https://nicolasfpauly.github.io/Qennel/knl/#library)
+[Download library.knl](dist/library.knl?raw=true) · [Guide](https://nicolasfpauly.github.io/Qennel/knl/#library)
 
 <img src="images/library-loop-solo.svg" alt="Loops with track 2 solo" width="640">
 
 ## Controls
 
+Stop Tape and press **Shift + Tape**. Turn blue to choose a source and green to browse. Click blue to cycle through names, duration and size. **Play** previews audio and **Stop** silences it.
+
 ### Clips
 
-Stop Tape. Hold **Tape** for 2 seconds to save or 3 seconds to rename. Open **Shift + Tape**. Turn blue for the source and green to browse. Press blue to cycle names, duration and size. [Clips screen](images/library-clips.svg)
+Hold **Tape** over a stopped clip for 2 seconds to save it. Keep holding for 3 seconds to edit its name. [Clips screen](images/library-clips.svg)
 
 **Shift + green** starts or confirms a rename. Green advances and orange cancels. **Scissors** opens Clip Editor.
 
@@ -22,12 +24,28 @@ Set IN and OUT. Hold **Shift + Lift** for 2 seconds to save all four tracks. Wai
 
 In Loop, tap **T1–T4** to select tracks. During playback, hold a track key for 300 ms to solo it. Release to restore the selection. **Lift** takes the selected tracks. **Drop** places them on empty, stopped Tape. **Stop** cancels a pending drop.
 
+### Recording
+
+Select **+ New** and click green. Choose an input with **Shift + Mic** and switch it on with **Mic**. Press **Rec** to start and **Stop** to save. If Clip Editor is installed, the take opens there. **Shift + white** duplicates a selected recording outside rename mode.
+
+### Files
+
+Browse the internal `.raw` audio library. Click green on a folder to open it or on `..` to go back. For WAV or AIFF imports, use **COM → DISK** and copy files into `/library/clips` or `/library/recordings`. Eject the volume before leaving DISK.
+
+### Sampler
+
+Browse the audio behind sampled synth presets. Only folders with playable samples appear. Preview a sound, then press **Lift** to copy the sample for Tape.
+
+### Drum
+
+Browse the audio behind sampled drum kits. **Play** previews the source recording. **Lift** copies the audio without the kit’s pad assignments. Open it with **Scissors** in Clip Editor to isolate a hit.
+
 ## Install
 
 Install [Gestures 0.4.0](https://github.com/nicolasfpauly/hundekraft-mods/raw/f8b23564c784e08769c8dadc712d1ea5e0621144/dist/gestures.knl) alongside Library and restart. Disable legacy TapeEdit if it owns Shift + Tape.
 
-The current [0.5.6 source](https://github.com/nicolasfpauly/hundekraft-mods/tree/f8b23564c784e08769c8dadc712d1ea5e0621144/modules/library) is in Hundekraft Mods. This repository’s local files are [0.3.0 for beta 25](dist/library.knl), with an 800 ms loop hold and no temporary solo.
+Back up your audio before testing. [Clip Editor](https://github.com/nicolasfpauly/clipeditor.knl) is optional.
 
 ## Credits
 
-Nicolas Franck Pauly · Hundekraft · [Licence](LICENSE) · [Notice](NOTICE)
+Nicolas Franck Pauly · Hundekraft · pcppcp (op1r) · [Licence](LICENSE) · [Notice](NOTICE)
