@@ -2,7 +2,7 @@
 
 Browse, record and reuse audio on Tape.
 
-0.5.6 · HK 3.4 beta 27 · experimental · OP-1 original
+0.7.1 · HK 3.4 beta 32 · experimental · OP-1 original
 
 [Download library.knl](dist/library.knl?raw=true) · [Guide](https://nicolasfpauly.github.io/Qennel/knl/#library)
 
@@ -14,9 +14,9 @@ Stop Tape and press **Shift + Tape**. Turn blue to choose a source and green to 
 
 <img src="images/library-clips.svg" alt="Library with Clips selected" width="640">
 
-Hold **Tape** over a stopped clip for 2 seconds to save it. Keep holding for 3 seconds to edit its name.
+Hold **Lift** over a stopped clip for 2 seconds to save it. Keep holding for 3 seconds to edit its name.
 
-**Shift + green** starts or confirms a rename. Green advances and orange cancels. **Scissors** opens Clip Editor.
+**Shift + green** starts or confirms a rename. Green advances and orange cancels. **Scissors** opens Clip Editor. Hold orange for 2 seconds to delete a clip and stay in the list. Press **Tape** to leave.
 
 ### Loops
 
@@ -24,7 +24,7 @@ Hold **Tape** over a stopped clip for 2 seconds to save it. Keep holding for 3 s
 
 Set IN and OUT. Hold **Shift + Lift** for 2 seconds to save all four tracks. Wait for confirmation. A short tap can cut audio.
 
-In Loop, tap **T1–T4** to select tracks. During playback, hold a track key for 300 ms to solo it. Release to restore the selection. **Lift** takes the selected tracks. **Drop** places them on empty, stopped Tape. **Stop** cancels a pending drop.
+In Loop, tap **T1–T4** to select tracks. During playback, hold a track key for 300 ms to solo it. Release to restore the selection. **Lift** takes the selected tracks. Press **Tape**, then **Drop** to paste on empty, stopped Tape. **Stop** cancels a pending drop.
 
 ### Sources
 
@@ -36,7 +36,7 @@ Select **+ New** and click green. Choose an input with **Shift + Mic** and switc
 
 #### Files
 
-Browse the internal `.raw` audio library. Click green on a folder to open it or on `..` to go back. For WAV or AIFF imports, use **COM → DISK** and copy files into `/library/clips` or `/library/recordings`. Eject the volume before leaving DISK.
+Browse the internal `.raw` audio library. Click green on a folder to open it or on `..` to go back. See [Finder sync](#finder-sync) to import samples.
 
 #### Sampler
 
@@ -46,11 +46,21 @@ Browse the audio behind sampled synth presets. Only folders with playable sample
 
 Browse the audio behind sampled drum kits. **Play** previews the source recording. **Lift** copies the audio without the kit’s pad assignments. Open it with **Scissors** in Clip Editor to isolate a hit.
 
+## Finder sync
+
+Press **Shift + COM → T3 (DISK)**. Open `library` in Finder. Rename or delete individual files in `clips`, `loops`, `recordings` or `files`. Keep the extension and limit clip and loop names to 14 characters. Use letters, digits, spaces, dots, hyphens and underscores.
+
+Add WAV or AIFF samples to `files`, including subfolders. Library converts them to 44.1 kHz mono, up to 90 seconds. Use a new name to import a different sound. Removing a whole folder leaves its contents on the OP-1.
+
+**Eject the volume in Finder before leaving DISK.** Library applies changes on exit or restart. A file conflict leaves the original in place. Check Qennel’s device log for details.
+
+Deleted audio stays on the OP-1 and appears in `library/recovered` on the next DISK visit. To restore a file, copy it into the original folder, remove the numeric prefix and choose an unused name. Recovery copies use internal storage and are never purged automatically.
+
 ## Install
 
 Install [Gestures 0.4.0](https://github.com/nicolasfpauly/hundekraft-mods/raw/f8b23564c784e08769c8dadc712d1ea5e0621144/dist/gestures.knl) alongside Library and restart. Disable legacy TapeEdit if it owns Shift + Tape.
 
-Back up your audio before testing. [Clip Editor](https://github.com/nicolasfpauly/clipeditor.knl) is optional.
+[Clip Editor](https://github.com/nicolasfpauly/clipeditor.knl) is optional.
 
 ## Credits
 
